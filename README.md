@@ -13,7 +13,7 @@ The repository includes Kubernetes manifests in `k8s/` for deployment, service, 
 ## Installation
 1. Clone the repository
 ```
-git clone https://github.com/LondheShubham153/django-notes-app.git
+git clone https://github.com/saurabhisane/mini-kubernetes-app.git
 ```
 
 2. Build the app
