@@ -1,10 +1,14 @@
-# Simple Notes App
-This is a simple notes app built with React and Django.
+# Mini Kubernetes Notes App
+This is a simple notes app built with React and Django, packaged as a mini Kubernetes project.
+
+## Kubernetes
+The repository includes Kubernetes manifests in `k8s/` for deployment, service, and namespace resources.
 
 ## Requirements
 1. Python 3.9
 2. Node.js
 3. React
+4. Docker
 
 ## Installation
 1. Clone the repository

@@ -1,0 +1,15 @@
+kind: Namespace
+apiVersion: v1
+metadata:
+  name: notes-app
+  labels:
+    app: notes-app
+  #   environment: development
+  #   owner: team-notes
+  #   team: platform
+  # annotations:
+  #   owner: "team-notes@example.com"
+  #   environment: "development"
+  #   purpose: "Namespace for the notes application"
+ 
+    
